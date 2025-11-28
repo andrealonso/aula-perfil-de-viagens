@@ -1,0 +1,11 @@
+#galeria {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+#galeria img {
+  width: 286px;
+  height: 286px;
+  object-fit: cover;
+}

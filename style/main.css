@@ -1,0 +1,43 @@
+.about {
+  padding-block: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.profile {
+  display: flex;
+  gap: 32px;
+}
+
+.about img {
+  width: 176px;
+  height: 176px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.descricao h1 {
+  font: var(--text-heading);
+}
+.descricao p {
+  width: 384px;
+  color: var(--text-color-primary);
+  font: var(--text-md);
+}
+
+#info {
+  width: 280px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+#info li img {
+  width: 24px;
+  height: 24px;
+}
+#info li {
+  display: flex;
+  gap: 8px;
+  font: var(--text-md);
+  color: var(--text-color-secondary);
+}

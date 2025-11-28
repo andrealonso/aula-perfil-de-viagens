@@ -1,0 +1,14 @@
+.nav-principal ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 16px;
+}
+.nav-principal ul li:nth-child(1) img {
+  height: 24px;
+  width: 24px;
+}
+
+.nav-principal img {
+  height: 40px;
+}
